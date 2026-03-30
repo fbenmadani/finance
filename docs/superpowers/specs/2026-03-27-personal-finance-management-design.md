@@ -1,4 +1,4 @@
-# Design Spec: Personal Finance Management
+md# Design Spec: Personal Finance Management
 
 **Date:** 2026-03-27
 **Status:** Draft

@@ -19,6 +19,21 @@
                         {{ __('Todos') }}
                     </flux:sidebar.item>
                 </flux:sidebar.group>
+
+                <flux:sidebar.group :heading="__('Finance')" class="grid">
+                    <flux:sidebar.item icon="chart-pie" :href="route('finance.dashboard')" :current="request()->routeIs('finance.dashboard')" wire:navigate>
+                        {{ __('Overview') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="arrows-right-left" :href="route('finance.transactions')" :current="request()->routeIs('finance.transactions')" wire:navigate>
+                        {{ __('Transactions') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="wallet" :href="route('finance.budgets')" :current="request()->routeIs('finance.budgets')" wire:navigate>
+                        {{ __('Budgets') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="trophy" :href="route('finance.saving-goals')" :current="request()->routeIs('finance.saving-goals')" wire:navigate>
+                        {{ __('Saving Goals') }}
+                    </flux:sidebar.item>
+                </flux:sidebar.group>
             </flux:sidebar.nav>
 
             <flux:spacer />
